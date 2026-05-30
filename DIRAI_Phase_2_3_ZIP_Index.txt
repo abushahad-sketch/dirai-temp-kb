@@ -1,0 +1,13 @@
+DIRAI Phase 2 and Phase 3 Operating Package v1
+
+This ZIP contains Phase 2 proposal-system assets and Phase 3 delivery-control assets.
+
+Use Phase 2 before proposal issuance.
+Use Phase 3 only after proposal and SOW approval.
+
+Core controls:
+- No new service categories.
+- No changes to locked Phase 1 pricing logic.
+- DIRAI fees remain separate from third-party costs.
+- No guaranteed outcomes, approvals, compliance, integrations, vendor performance, or commercial results.
+- Any out-of-scope request requires change control.
